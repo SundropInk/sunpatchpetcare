@@ -24,10 +24,11 @@
     --cream-2:#fff2d0;
     --sun:#ffdb83;
     --sun-deep:#e6bf5f;
-    --coral:#E89B8A;
-    --coral-deep:#D9806E;
+    --coral:#F2A875;
+    --coral-deep:#ED6C4F;
+    --coral-ink:#C4472B;
     --ink:#3e668f;
-    --ink-soft:#5a7c9e;
+    --ink-soft:#4d7090;
     --teal:#aab4e7;
     --sky:#81A9CC;
     --white:#FFFDF9;
@@ -87,7 +88,7 @@
   }
   .nav-login:hover{border-bottom-color:var(--coral);}
   .nav-cta{
-    background:var(--coral); color:var(--white); padding:10px 20px;
+    background:var(--coral-ink); color:var(--white); padding:10px 20px;
     border-radius:999px; font-weight:800; text-decoration:none; font-size:0.9rem;
     white-space:nowrap;
   }
@@ -104,7 +105,7 @@
   }
   .eyebrow{
     display:inline-flex; align-items:center; gap:8px;
-    background:var(--cream-2); color:var(--coral-deep);
+    background:var(--cream-2); color:var(--coral-ink);
     padding:6px 14px; border-radius:999px; font-weight:800;
     font-size:0.8rem; letter-spacing:0.06em; text-transform:uppercase;
     margin-bottom:18px;
@@ -122,7 +123,7 @@
     transition:transform .15s ease;
   }
   .btn:hover{transform:translateY(-2px);}
-  .btn-primary{background:var(--coral); color:var(--white);}
+  .btn-primary{background:var(--coral-ink); color:var(--white);}
   .btn-secondary{background:transparent; color:var(--ink); border-color:var(--ink);}
 
   .hero-art{
@@ -155,7 +156,7 @@
   .card{
     background:var(--white); border-radius:var(--radius-lg);
     padding:34px 28px; border:1px solid rgba(32,48,74,0.07);
-    box-shadow:0 10px 24px rgba(238,142,119,0.08);
+    box-shadow:0 10px 24px rgba(237,108,79,0.08);
     position:relative;
   }
   .card .icon{
@@ -171,7 +172,7 @@
   .badge-soon{
     display:inline-block; font-size:0.72rem; font-weight:700;
     letter-spacing:0.04em; text-transform:uppercase;
-    color:var(--coral-deep); background:rgba(224,115,87,0.12);
+    color:var(--coral-ink); background:rgba(237,108,79,0.12);
     border-radius:999px; padding:4px 12px; margin-bottom:14px;
   }
   @media (max-width:900px){ .cards{grid-template-columns:repeat(2,1fr);} }
@@ -183,7 +184,7 @@
     max-width:640px; margin:0 auto;
     background:var(--white); border-radius:var(--radius-lg);
     border:1px solid rgba(32,48,74,0.07);
-    box-shadow:0 10px 24px rgba(238,142,119,0.08);
+    box-shadow:0 10px 24px rgba(237,108,79,0.08);
     overflow:hidden;
   }
   .price-row{
@@ -228,7 +229,7 @@
   .about-art img{height:70%; width:70%; object-fit:contain;}
   .photo-placeholder{
     flex-direction:column; gap:10px;
-    border:2px dashed rgba(238,142,119,0.4);
+    border:2px dashed rgba(237,108,79,0.4);
   }
   .photo-placeholder span{
     font-weight:700; font-size:0.85rem; color:var(--ink-soft);
@@ -280,7 +281,7 @@
   .contact p.lede{color:var(--ink-soft); max-width:50ch; margin:0 auto 34px;}
   .contact-card{
     background:var(--white); border-radius:var(--radius-lg);
-    padding:40px 34px; box-shadow:0 14px 34px rgba(238,142,119,0.12);
+    padding:40px 34px; box-shadow:0 14px 34px rgba(237,108,79,0.12);
     display:flex; flex-direction:column; gap:18px; align-items:center;
   }
   .contact-row{
@@ -293,7 +294,7 @@
   }
   .contact-item .label{
     font-weight:800; text-transform:uppercase; font-size:0.72rem;
-    letter-spacing:0.08em; color:var(--coral-deep); margin-bottom:6px;
+    letter-spacing:0.08em; color:var(--coral-ink); margin-bottom:6px;
   }
   .contact-item .value{font-weight:700; font-size:1.05rem;}
   .contact-item .value a{text-decoration:none; color:var(--ink);}
@@ -364,11 +365,11 @@
   .field textarea{min-height:100px; resize:vertical;}
   .field-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
   .submit-btn{
-    background:var(--coral); color:var(--white); border:none;
+    background:var(--coral-ink); color:var(--white); border:none;
     padding:14px 28px; border-radius:999px; font-weight:800; font-size:1rem;
     cursor:pointer; width:100%;
   }
-  .submit-btn:hover{background:var(--coral-deep);}
+  .submit-btn:hover{background:#A93A22;}
   .resource-list{display:flex; flex-direction:column; gap:16px;}
   .resource-item{
     display:flex; align-items:center; justify-content:space-between; gap:16px;
@@ -378,13 +379,13 @@
   .resource-item h3{margin:0 0 4px; font-size:1.15rem;}
   .resource-item p{margin:0; font-size:0.88rem; color:var(--ink-soft);}
   .resource-dl{
-    background:var(--coral); color:var(--white); text-decoration:none;
+    background:var(--coral-ink); color:var(--white); text-decoration:none;
     padding:9px 18px; border-radius:999px; font-weight:800; font-size:0.85rem; white-space:nowrap;
   }
   .login-card{text-align:center;}
   .login-card p{color:var(--ink-soft); margin-bottom:26px;}
   .portal-btn{
-    display:inline-block; background:var(--coral); color:var(--white);
+    display:inline-block; background:var(--coral-ink); color:var(--white);
     text-decoration:none; padding:15px 34px; border-radius:999px; font-weight:800;
   }
   .note-small{margin-top:24px; font-size:0.85rem; color:var(--ink-soft);}
@@ -408,12 +409,15 @@
   }
   .pw.open .pw-card{display:block;}
   .pw-card h3{margin:0 0 8px; font-size:1.05rem; color:var(--coral-deep);}
-  .pw-row{display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px solid rgba(232,155,138,0.25); color:var(--ink);}
+  .pw-row{display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px solid rgba(242,168,117,0.25); color:var(--ink);}
   .pw-row small{display:block; color:var(--ink-soft); font-size:0.76rem;}
-  .pw-row b{color:var(--coral-deep); white-space:nowrap;}
+  .pw-row b{color:var(--coral-ink); white-space:nowrap;}
   .pw-sub{margin:10px 0 4px; font-weight:700; font-size:0.8rem; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.04em;}
   .pw-card ul{margin:0; padding-left:18px; color:var(--ink-soft); font-size:0.82rem; line-height:1.6;}
-  .pw-card a{color:var(--coral-deep); font-weight:700;}
+  .pw-card a{color:var(--coral-ink); font-weight:700;}
+  .footer-links{margin:0 0 12px; font-size:0.92rem;}
+  .footer-links a{color:var(--ink); font-weight:700; text-decoration:none; margin:0 10px;}
+  .footer-links a:hover{color:var(--coral-ink); text-decoration:underline;}
 </style>
 </head>
 <body>
@@ -432,10 +436,8 @@
         <li><a href="index.html#services">Services</a></li>
         <li><a href="index.html#pricing">Pricing</a></li>
         <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#area">Service Area</a></li>
         <li><a href="resources.html">Client Forms</a></li>
         <li><a href="faq.html">FAQ</a></li>
-        <li><a href="local-resources.html">Local Resources</a></li>
       </ul>
       </nav>
       <div class="nav-actions">
@@ -451,13 +453,13 @@
   <h1>Request Care</h1>
   <p>Tell me a bit about you and your pets, and I'll follow up to set up a consultation.</p>
 </div>
-<div class="panel" style="margin-bottom:16px; padding:20px 28px; background:var(--cream-2); border:1.5px solid rgba(217,128,110,0.25);">
-  <p style="margin:0; font-weight:700; color:var(--coral-deep); font-size:0.95rem;">Currently unavailable: December 22&ndash;29</p>
+<div class="panel" style="margin-bottom:16px; padding:20px 28px; background:var(--cream-2); border:1.5px solid rgba(237,108,79,0.25);">
+  <p style="margin:0; font-weight:700; color:var(--coral-ink); font-size:0.95rem;">Currently unavailable: December 22&ndash;29</p>
   <p style="margin:4px 0 0; color:var(--ink-soft); font-size:0.88rem;">I'll be out of town over the holidays and unable to take visits during this window. Please plan travel dates around this if possible!</p>
 </div>
 <div class="panel" style="margin-bottom:16px; padding:20px 28px; text-align:center;">
   <p style="margin:0 0 12px; font-weight:700; color:var(--ink); font-size:0.98rem;">Prefer to just pick a time yourself?</p>
-  <a href="https://calendar.app.google/UXLNSSb8EbuJSYRe6" target="_blank" rel="noopener" style="display:inline-block; background:#E89B8A; color:#1a3a4a; padding:12px 28px; border-radius:8px; text-decoration:none; font-weight:700;">Book a Call</a>
+  <a href="https://calendar.app.google/UXLNSSb8EbuJSYRe6" target="_blank" rel="noopener" style="display:inline-block; background:#F2A875; color:#1a3a4a; padding:12px 28px; border-radius:8px; text-decoration:none; font-weight:700;">Book a Call</a>
   <p style="margin:12px 0 0; font-size:0.78rem; color:var(--ink-soft);">If the times shown look off, it's a known Google Calendar timezone display bug &mdash; try opening the link in an incognito/private window, or just text (720) 584-6059 to confirm.</p>
 </div>
 <div class="panel">
@@ -484,9 +486,11 @@
       <label for="service">What do you need?</label>
       <select id="service" name="service">
         <option>Drop-in visits</option>
+        <option>Cat &amp; small pet visit</option>
         <option>Dog walks</option>
         <option>Midday walk</option>
         <option>Evening / night sit</option>
+        <option>Reptile care</option>
         <option>Not sure yet</option>
       </select>
     </div>
@@ -536,16 +540,16 @@ document.getElementById('interestForm').addEventListener('submit', function(e){
     if (response.ok) {
       form.reset();
       form.style.display = 'none';
-      note.innerHTML = '<strong style="color:var(--coral-deep);">Thanks! Your request is in \u2014 I\'ll follow up soon.</strong> Prefer to call or text? Reach me at (720) 584-6059.';
+      note.innerHTML = '<strong style="color:var(--coral-ink);">Thanks! Your request is in \u2014 I\'ll follow up soon.</strong> Prefer to call or text? Reach me at (720) 584-6059.';
     } else {
       btn.disabled = false;
       btn.textContent = 'Send Request';
-      note.innerHTML = '<strong style="color:var(--coral-deep);">Something went wrong sending that.</strong> Please text or call instead: (720) 584-6059.';
+      note.innerHTML = '<strong style="color:var(--coral-ink);">Something went wrong sending that.</strong> Please text or call instead: (720) 584-6059.';
     }
   }).catch(() => {
     btn.disabled = false;
     btn.textContent = 'Send Request';
-    note.innerHTML = '<strong style="color:var(--coral-deep);">Something went wrong sending that.</strong> Please text or call instead: (720) 584-6059.';
+    note.innerHTML = '<strong style="color:var(--coral-ink);">Something went wrong sending that.</strong> Please text or call instead: (720) 584-6059.';
   });
 });
 </script>
@@ -594,6 +598,7 @@ document.getElementById('interestForm').addEventListener('submit', function(e){
     <img src="ShorthandLogo.png" alt="Sun Patch Pet Care paw mark">
   </div>
   <p class="footer-tagline">A little sunshine while you're away.</p>
+  <p class="footer-links"><a href="index.html#area">Service Area</a><a href="local-resources.html">Local Resources</a><a href="reviews.html">Kind Words</a></p>
   &copy; 2026 Sun Patch Pet Care
 </footer>
 <script>
