@@ -26,7 +26,9 @@
     --sun-deep:#e6bf5f;
     --coral:#F2A875;
     --coral-deep:#ED6C4F;
-    --coral-ink:#C4472B;
+    --sunburn:#DE5271;
+    --sunburn-dark:#C94463;
+    --coral-ink:#DE5271;
     --ink:#3e668f;
     --ink-soft:#4d7090;
     --teal:#aab4e7;
@@ -88,7 +90,7 @@
   }
   .nav-login:hover{border-bottom-color:var(--coral);}
   .nav-cta{
-    background:var(--coral-ink); color:var(--white); padding:10px 20px;
+    background:var(--sunburn); color:var(--white); padding:10px 20px;
     border-radius:999px; font-weight:800; text-decoration:none; font-size:0.9rem;
     white-space:nowrap;
   }
@@ -123,7 +125,7 @@
     transition:transform .15s ease;
   }
   .btn:hover{transform:translateY(-2px);}
-  .btn-primary{background:var(--coral-ink); color:var(--white);}
+  .btn-primary{background:var(--sunburn); color:var(--white);}
   .btn-secondary{background:transparent; color:var(--ink); border-color:var(--ink);}
 
   .hero-art{
@@ -365,11 +367,11 @@
   .field textarea{min-height:100px; resize:vertical;}
   .field-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
   .submit-btn{
-    background:var(--coral-ink); color:var(--white); border:none;
+    background:var(--sunburn); color:var(--white); border:none;
     padding:14px 28px; border-radius:999px; font-weight:800; font-size:1rem;
     cursor:pointer; width:100%;
   }
-  .submit-btn:hover{background:#A93A22;}
+  .submit-btn:hover{background:var(--sunburn-dark);}
   .resource-list{display:flex; flex-direction:column; gap:16px;}
   .resource-item{
     display:flex; align-items:center; justify-content:space-between; gap:16px;
@@ -379,13 +381,13 @@
   .resource-item h3{margin:0 0 4px; font-size:1.15rem;}
   .resource-item p{margin:0; font-size:0.88rem; color:var(--ink-soft);}
   .resource-dl{
-    background:var(--coral-ink); color:var(--white); text-decoration:none;
+    background:var(--sunburn); color:var(--white); text-decoration:none;
     padding:9px 18px; border-radius:999px; font-weight:800; font-size:0.85rem; white-space:nowrap;
   }
   .login-card{text-align:center;}
   .login-card p{color:var(--ink-soft); margin-bottom:26px;}
   .portal-btn{
-    display:inline-block; background:var(--coral-ink); color:var(--white);
+    display:inline-block; background:var(--sunburn); color:var(--white);
     text-decoration:none; padding:15px 34px; border-radius:999px; font-weight:800;
   }
   .note-small{margin-top:24px; font-size:0.85rem; color:var(--ink-soft);}
@@ -423,7 +425,9 @@
   .footer-links a{color:var(--ink); font-weight:700; text-decoration:none; margin:0 10px;}
   .footer-links a:hover{color:var(--coral-ink); text-decoration:underline;}
 </style>
-</head>
+<style>
+.gingham-top{height:4px;background:var(--coral);opacity:.9}
+</style></head>
 <body>
 <header>
   <div class="nav">
@@ -451,7 +455,7 @@
     </div>
   </div>
 </header>
-<div class="gingham"></div>
+<div class="gingham-top"></div>
 <div class="subhero">
   <span class="eyebrow">Reviews</span>
   <h1>Kind Words</h1>

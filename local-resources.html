@@ -26,9 +26,10 @@
     --sun-deep:#e6bf5f;
     --coral:#F2A875;
     --coral-deep:#ED6C4F;
-    --coral-ink:#C4472B;
+    --sunburn:#DE5271;
+    --sunburn-dark:#C94463;
     --ink:#3e668f;
-    --ink-soft:#4d7090;
+    --ink-soft:#5a7c9e;
     --teal:#aab4e7;
     --sky:#81A9CC;
     --white:#FFFDF9;
@@ -88,7 +89,7 @@
   }
   .nav-login:hover{border-bottom-color:var(--coral);}
   .nav-cta{
-    background:var(--coral-ink); color:var(--white); padding:10px 20px;
+    background:var(--sunburn); color:var(--white); padding:10px 20px;
     border-radius:999px; font-weight:800; text-decoration:none; font-size:0.9rem;
     white-space:nowrap;
   }
@@ -105,7 +106,7 @@
   }
   .eyebrow{
     display:inline-flex; align-items:center; gap:8px;
-    background:var(--cream-2); color:var(--coral-ink);
+    background:var(--cream-2); color:var(--coral-deep);
     padding:6px 14px; border-radius:999px; font-weight:800;
     font-size:0.8rem; letter-spacing:0.06em; text-transform:uppercase;
     margin-bottom:18px;
@@ -123,7 +124,7 @@
     transition:transform .15s ease;
   }
   .btn:hover{transform:translateY(-2px);}
-  .btn-primary{background:var(--coral-ink); color:var(--white);}
+  .btn-primary{background:var(--sunburn); color:var(--white);}
   .btn-secondary{background:transparent; color:var(--ink); border-color:var(--ink);}
 
   .hero-art{
@@ -156,7 +157,7 @@
   .card{
     background:var(--white); border-radius:var(--radius-lg);
     padding:34px 28px; border:1px solid rgba(32,48,74,0.07);
-    box-shadow:0 10px 24px rgba(237,108,79,0.08);
+    box-shadow:0 10px 24px rgba(238,142,119,0.08);
     position:relative;
   }
   .card .icon{
@@ -172,7 +173,7 @@
   .badge-soon{
     display:inline-block; font-size:0.72rem; font-weight:700;
     letter-spacing:0.04em; text-transform:uppercase;
-    color:var(--coral-ink); background:rgba(237,108,79,0.12);
+    color:var(--coral-deep); background:rgba(224,115,87,0.12);
     border-radius:999px; padding:4px 12px; margin-bottom:14px;
   }
   @media (max-width:900px){ .cards{grid-template-columns:repeat(2,1fr);} }
@@ -184,7 +185,7 @@
     max-width:640px; margin:0 auto;
     background:var(--white); border-radius:var(--radius-lg);
     border:1px solid rgba(32,48,74,0.07);
-    box-shadow:0 10px 24px rgba(237,108,79,0.08);
+    box-shadow:0 10px 24px rgba(238,142,119,0.08);
     overflow:hidden;
   }
   .price-row{
@@ -229,7 +230,7 @@
   .about-art img{height:70%; width:70%; object-fit:contain;}
   .photo-placeholder{
     flex-direction:column; gap:10px;
-    border:2px dashed rgba(237,108,79,0.4);
+    border:2px dashed rgba(238,142,119,0.4);
   }
   .photo-placeholder span{
     font-weight:700; font-size:0.85rem; color:var(--ink-soft);
@@ -281,7 +282,7 @@
   .contact p.lede{color:var(--ink-soft); max-width:50ch; margin:0 auto 34px;}
   .contact-card{
     background:var(--white); border-radius:var(--radius-lg);
-    padding:40px 34px; box-shadow:0 14px 34px rgba(237,108,79,0.12);
+    padding:40px 34px; box-shadow:0 14px 34px rgba(238,142,119,0.12);
     display:flex; flex-direction:column; gap:18px; align-items:center;
   }
   .contact-row{
@@ -294,7 +295,7 @@
   }
   .contact-item .label{
     font-weight:800; text-transform:uppercase; font-size:0.72rem;
-    letter-spacing:0.08em; color:var(--coral-ink); margin-bottom:6px;
+    letter-spacing:0.08em; color:var(--coral-deep); margin-bottom:6px;
   }
   .contact-item .value{font-weight:700; font-size:1.05rem;}
   .contact-item .value a{text-decoration:none; color:var(--ink);}
@@ -365,11 +366,11 @@
   .field textarea{min-height:100px; resize:vertical;}
   .field-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
   .submit-btn{
-    background:var(--coral-ink); color:var(--white); border:none;
+    background:var(--sunburn); color:var(--white); border:none;
     padding:14px 28px; border-radius:999px; font-weight:800; font-size:1rem;
     cursor:pointer; width:100%;
   }
-  .submit-btn:hover{background:#A93A22;}
+  .submit-btn:hover{background:var(--sunburn-dark);}
   .resource-list{display:flex; flex-direction:column; gap:16px;}
   .resource-item{
     display:flex; align-items:center; justify-content:space-between; gap:16px;
@@ -379,13 +380,13 @@
   .resource-item h3{margin:0 0 4px; font-size:1.15rem;}
   .resource-item p{margin:0; font-size:0.88rem; color:var(--ink-soft);}
   .resource-dl{
-    background:var(--coral-ink); color:var(--white); text-decoration:none;
+    background:var(--sunburn); color:var(--white); text-decoration:none;
     padding:9px 18px; border-radius:999px; font-weight:800; font-size:0.85rem; white-space:nowrap;
   }
   .login-card{text-align:center;}
   .login-card p{color:var(--ink-soft); margin-bottom:26px;}
   .portal-btn{
-    display:inline-block; background:var(--coral-ink); color:var(--white);
+    display:inline-block; background:var(--sunburn); color:var(--white);
     text-decoration:none; padding:15px 34px; border-radius:999px; font-weight:800;
   }
   .note-small{margin-top:24px; font-size:0.85rem; color:var(--ink-soft);}
@@ -397,7 +398,7 @@
   .lr-jump span{font-weight:700; color:var(--ink-soft); font-size:0.9rem;}
   .lr-jump a{
     padding:6px 14px; border-radius:999px; text-decoration:none; font-size:0.88rem; font-weight:700;
-    background:var(--cream-2); color:var(--ink); border:1px solid rgba(237,108,79,0.3);
+    background:var(--cream-2); color:var(--ink); border:1px solid rgba(217,128,110,0.3);
   }
   .lr-jump a:hover{background:var(--coral); color:#1a3a4a;}
   .lr-item{border:1px solid rgba(62,102,143,0.14); border-radius:var(--radius-md); margin-bottom:14px; background:var(--white); scroll-margin-top:90px;}
@@ -413,11 +414,37 @@
   .lr-item[open] .lr-chev{color:var(--ink-soft); transform:translateY(-3px) rotate(-8deg);}
   @media (prefers-reduced-motion:reduce){.lr-chev{transition:none}}
   .lr-body{padding:0 22px 20px;}
-  .footer-links{margin:0 0 12px; font-size:0.92rem;}
-  .footer-links a{color:var(--ink); font-weight:700; text-decoration:none; margin:0 10px;}
-  .footer-links a:hover{color:var(--coral-ink); text-decoration:underline;}
+
+  /* Nav: one line on wide screens, collapses to the menu below 1240px */
+  .nav{max-width:1240px;}
+  .brand span, nav a, .nav-login, .nav-cta{white-space:nowrap;}
+  @media (min-width:1241px){
+    .nav-menu{gap:20px;} nav ul{gap:18px;} nav a{font-size:0.9rem;}
+    .nav-actions{gap:12px;} .nav-cta{padding:9px 16px;}
+  }
+  @media (max-width:1240px){
+    .nav{padding:14px 18px;}
+    .brand span{font-size:1.35rem;}
+    .brand img{height:36px; width:36px;}
+    .nav-toggle{display:block;}
+    .nav-menu{
+      display:none; position:absolute; top:100%; left:0; right:0; z-index:60;
+      background:var(--cream); flex-direction:column; align-items:stretch; gap:0;
+      padding:6px 24px 20px; border-bottom:1px solid rgba(32,48,74,0.08);
+      box-shadow:0 14px 24px rgba(32,48,74,0.08);
+    }
+    .nav-menu.open{display:flex;}
+    nav ul{display:flex; flex-direction:column; gap:0; width:100%;}
+    nav ul li{border-top:1px solid rgba(32,48,74,0.08);}
+    nav ul li a{display:block; padding:14px 2px; font-size:0.95rem;}
+    .nav-actions{flex-direction:column; align-items:stretch; width:100%; gap:10px; margin-top:12px;}
+    .nav-login{text-align:center; padding:10px 0;}
+    .nav-cta{text-align:center;}
+  }
 </style>
-</head>
+<style>
+.gingham-top{height:4px;background:var(--coral);opacity:.9}
+</style></head>
 <body>
 <header>
   <div class="nav">
@@ -434,8 +461,10 @@
         <li><a href="index.html#services">Services</a></li>
         <li><a href="index.html#pricing">Pricing</a></li>
         <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#area">Service Area</a></li>
         <li><a href="resources.html">Client Forms</a></li>
         <li><a href="faq.html">FAQ</a></li>
+        <li><a href="local-resources.html">Local Resources</a></li>
       </ul>
       </nav>
       <div class="nav-actions">
@@ -445,7 +474,7 @@
     </div>
   </div>
 </header>
-<div class="gingham"></div>
+<div class="gingham-top"></div>
 <div class="subhero">
   <span class="eyebrow">Good to Know</span>
   <h1>Local Pet Resources</h1>
@@ -464,7 +493,7 @@
     <ul style="margin:0; padding-left:20px; color:var(--ink); line-height:1.7;">
       <li><strong>Know the signs of an emergency:</strong> difficulty breathing, uncontrolled bleeding, collapse, repeated vomiting/diarrhea, suspected poisoning, or a bloated/distended abdomen all warrant an immediate vet call.</li>
       <li><strong>Keep a pet first aid kit on hand:</strong> gauze, self-adhering vet wrap, blunt-tip scissors, tweezers, saline solution, a muzzle (even friendly pets may bite when in pain), and your vet's phone number written down, not just saved digitally.</li>
-      <li><strong>ASPCA Animal Poison Control:</strong> <a href="tel:8884264435" style="color:var(--coral-ink); font-weight:700;">(888) 426-4435</a> &mdash; a consultation fee may apply, but it's staffed 24/7 by veterinary toxicologists.</li>
+      <li><strong>ASPCA Animal Poison Control:</strong> <a href="tel:8884264435" style="color:var(--coral-deep); font-weight:700;">(888) 426-4435</a> &mdash; a consultation fee may apply, but it's staffed 24/7 by veterinary toxicologists.</li>
       <li><strong>Heatstroke:</strong> excessive panting, drooling, and lethargy in warm weather are early signs &mdash; move to shade/AC, offer water, and call your vet. Never leave a pet in a parked car, even briefly.</li>
       <li><strong>Minor cuts or limping:</strong> gently clean with saline, keep them calm and off the affected area, and call your vet if it doesn't improve within a day or seems painful.</li>
     </ul>
@@ -523,7 +552,7 @@
     </div>
   </details>
 
-<p style="margin:22px 0 0; text-align:center; color:var(--ink-soft); font-size:0.85rem;">Know a great local spot, shop, or trainer we should add? <a href="mailto:community@sunpatchpetcare.com" style="color:var(--coral-ink); font-weight:700;">Let us know</a>.</p>
+<p style="margin:22px 0 0; text-align:center; color:var(--ink-soft); font-size:0.85rem;">Know a great local spot, shop, or trainer we should add? <a href="mailto:community@sunpatchpetcare.com" style="color:var(--coral-deep); font-weight:700;">Let us know</a>.</p>
 
 </div>
 <div class="gingham"></div>
@@ -532,7 +561,6 @@
     <img src="ShorthandLogo.png" alt="Sun Patch Pet Care paw mark">
   </div>
   <p class="footer-tagline">A little sunshine while you're away.</p>
-  <p class="footer-links"><a href="index.html#area">Service Area</a><a href="local-resources.html">Local Resources</a><a href="reviews.html">Kind Words</a></p>
   &copy; 2026 Sun Patch Pet Care
 </footer>
 <script>

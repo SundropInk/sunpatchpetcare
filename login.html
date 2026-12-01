@@ -16,8 +16,10 @@
     --cream-2:#fff2d0;
     --sun:#ffdb83;
     --sun-deep:#e6bf5f;
-    --coral:#E89B8A;
-    --coral-deep:#D9806E;
+    --coral:#F2A875;
+    --coral-deep:#ED6C4F;
+    --sunburn:#DE5271;
+    --sunburn-dark:#C94463;
     --ink:#3e668f;
     --ink-soft:#5a7c9e;
     --teal:#aab4e7;
@@ -79,7 +81,7 @@
   }
   .nav-login:hover{border-bottom-color:var(--coral);}
   .nav-cta{
-    background:var(--coral); color:var(--white); padding:10px 20px;
+    background:var(--sunburn); color:var(--white); padding:10px 20px;
     border-radius:999px; font-weight:800; text-decoration:none; font-size:0.9rem;
     white-space:nowrap;
   }
@@ -114,7 +116,7 @@
     transition:transform .15s ease;
   }
   .btn:hover{transform:translateY(-2px);}
-  .btn-primary{background:var(--coral); color:var(--white);}
+  .btn-primary{background:var(--sunburn); color:var(--white);}
   .btn-secondary{background:transparent; color:var(--ink); border-color:var(--ink);}
 
   .hero-art{
@@ -356,11 +358,11 @@
   .field textarea{min-height:100px; resize:vertical;}
   .field-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
   .submit-btn{
-    background:var(--coral); color:var(--white); border:none;
+    background:var(--sunburn); color:var(--white); border:none;
     padding:14px 28px; border-radius:999px; font-weight:800; font-size:1rem;
     cursor:pointer; width:100%;
   }
-  .submit-btn:hover{background:var(--coral-deep);}
+  .submit-btn:hover{background:var(--sunburn-dark);}
   .resource-list{display:flex; flex-direction:column; gap:16px;}
   .resource-item{
     display:flex; align-items:center; justify-content:space-between; gap:16px;
@@ -370,20 +372,22 @@
   .resource-item h3{margin:0 0 4px; font-size:1.15rem;}
   .resource-item p{margin:0; font-size:0.88rem; color:var(--ink-soft);}
   .resource-dl{
-    background:var(--coral); color:var(--white); text-decoration:none;
+    background:var(--sunburn); color:var(--white); text-decoration:none;
     padding:9px 18px; border-radius:999px; font-weight:800; font-size:0.85rem; white-space:nowrap;
   }
   .login-card{text-align:center;}
   .login-card p{color:var(--ink-soft); margin-bottom:26px;}
   .portal-btn{
-    display:inline-block; background:var(--coral); color:var(--white);
+    display:inline-block; background:var(--sunburn); color:var(--white);
     text-decoration:none; padding:15px 34px; border-radius:999px; font-weight:800;
   }
   .note-small{margin-top:24px; font-size:0.85rem; color:var(--ink-soft);}
   @media (max-width:640px){ .field-row{grid-template-columns:1fr;} .resource-item{flex-direction:column; align-items:flex-start;} }
 
 </style>
-</head>
+<style>
+.gingham-top{height:4px;background:var(--coral);opacity:.9}
+</style></head>
 <body>
 <header>
   <div class="nav">
@@ -413,7 +417,7 @@
     </div>
   </div>
 </header>
-<div class="gingham"></div>
+<div class="gingham-top"></div>
 <div class="subhero">
   <span class="eyebrow">Existing Clients</span>
 </div>
@@ -498,8 +502,35 @@
   }
 
   .portal-login-note a {
-    color: #E89B8A;
+    color: #F2A875;
     text-decoration: underline;
+  }
+
+  /* Nav: one line on wide screens, collapses to the menu below 1240px */
+  .nav{max-width:1240px;}
+  .brand span, nav a, .nav-login, .nav-cta{white-space:nowrap;}
+  @media (min-width:1241px){
+    .nav-menu{gap:20px;} nav ul{gap:18px;} nav a{font-size:0.9rem;}
+    .nav-actions{gap:12px;} .nav-cta{padding:9px 16px;}
+  }
+  @media (max-width:1240px){
+    .nav{padding:14px 18px;}
+    .brand span{font-size:1.35rem;}
+    .brand img{height:36px; width:36px;}
+    .nav-toggle{display:block;}
+    .nav-menu{
+      display:none; position:absolute; top:100%; left:0; right:0; z-index:60;
+      background:var(--cream); flex-direction:column; align-items:stretch; gap:0;
+      padding:6px 24px 20px; border-bottom:1px solid rgba(32,48,74,0.08);
+      box-shadow:0 14px 24px rgba(32,48,74,0.08);
+    }
+    .nav-menu.open{display:flex;}
+    nav ul{display:flex; flex-direction:column; gap:0; width:100%;}
+    nav ul li{border-top:1px solid rgba(32,48,74,0.08);}
+    nav ul li a{display:block; padding:14px 2px; font-size:0.95rem;}
+    .nav-actions{flex-direction:column; align-items:stretch; width:100%; gap:10px; margin-top:12px;}
+    .nav-login{text-align:center; padding:10px 0;}
+    .nav-cta{text-align:center;}
   }
 </style>
 </div>

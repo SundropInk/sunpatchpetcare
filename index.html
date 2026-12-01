@@ -28,9 +28,10 @@
     --sun-deep:#e6bf5f;
     --coral:#F2A875;
     --coral-deep:#ED6C4F;
-    --coral-ink:#C4472B;
+    --sunburn:#DE5271;
+    --sunburn-dark:#C94463;
     --ink:#3e668f;
-    --ink-soft:#4d7090;
+    --ink-soft:#5a7c9e;
     --teal:#aab4e7;
     --sky:#81A9CC;
     --white:#FFFDF9;
@@ -94,7 +95,7 @@
   }
   .nav-login:hover{border-bottom-color:var(--coral);}
   .nav-cta{
-    background:var(--coral-ink); color:var(--white); padding:10px 20px;
+    background:var(--sunburn); color:var(--white); padding:10px 20px;
     border-radius:999px; font-weight:800; text-decoration:none; font-size:0.9rem;
     white-space:nowrap;
   }
@@ -110,7 +111,7 @@
   }
   .eyebrow{
     display:inline-flex; align-items:center; gap:8px;
-    background:var(--cream-2); color:var(--coral-ink);
+    background:var(--cream-2); color:var(--coral-deep);
     padding:6px 14px; border-radius:999px; font-weight:800;
     font-size:0.8rem; letter-spacing:0.06em; text-transform:uppercase;
     margin-bottom:18px;
@@ -128,7 +129,7 @@
     transition:transform .15s ease;
   }
   .btn:hover{transform:translateY(-2px);}
-  .btn-primary{background:var(--coral-ink); color:var(--white);}
+  .btn-primary{background:var(--sunburn); color:var(--white);}
   .btn-secondary{background:transparent; color:var(--ink); border-color:var(--ink);}
 
   .hero-art{
@@ -160,7 +161,7 @@
   .card{
     background:var(--white); border-radius:var(--radius-lg);
     padding:34px 28px; border:1px solid rgba(32,48,74,0.07);
-    box-shadow:0 10px 24px rgba(237,108,79,0.08);
+    box-shadow:0 10px 24px rgba(238,142,119,0.08);
     position:relative;
   }
   .card .icon{
@@ -176,7 +177,7 @@
   .badge-soon{
     display:inline-block; font-size:0.72rem; font-weight:700;
     letter-spacing:0.04em; text-transform:uppercase;
-    color:var(--coral-ink); background:rgba(237,108,79,0.12);
+    color:var(--coral-deep); background:rgba(224,115,87,0.12);
     border-radius:999px; padding:4px 12px; margin-bottom:14px;
   }
   @media (max-width:900px){ .cards{grid-template-columns:repeat(2,1fr);} }
@@ -187,7 +188,7 @@
     max-width:640px; margin:0 auto;
     background:var(--white); border-radius:var(--radius-lg);
     border:1px solid rgba(32,48,74,0.07);
-    box-shadow:0 10px 24px rgba(237,108,79,0.08);
+    box-shadow:0 10px 24px rgba(238,142,119,0.08);
     overflow:hidden;
   }
   .price-row{
@@ -230,7 +231,7 @@
   .about-art img{height:70%; width:70%; object-fit:contain;}
   .photo-placeholder{
     flex-direction:column; gap:10px;
-    border:2px dashed rgba(237,108,79,0.4);
+    border:2px dashed rgba(238,142,119,0.4);
   }
   .photo-placeholder span{
     font-weight:700; font-size:0.85rem; color:var(--ink-soft);
@@ -258,7 +259,7 @@
   .contact p.lede{color:var(--ink-soft); max-width:50ch; margin:0 auto 34px;}
   .contact-card{
     background:var(--white); border-radius:var(--radius-lg);
-    padding:40px 34px; box-shadow:0 14px 34px rgba(237,108,79,0.12);
+    padding:40px 34px; box-shadow:0 14px 34px rgba(238,142,119,0.12);
     display:flex; flex-direction:column; gap:18px; align-items:center;
   }
   .contact-row{
@@ -271,7 +272,7 @@
   }
   .contact-item .label{
     font-weight:800; text-transform:uppercase; font-size:0.72rem;
-    letter-spacing:0.08em; color:var(--coral-ink); margin-bottom:6px;
+    letter-spacing:0.08em; color:var(--coral-deep); margin-bottom:6px;
   }
   .contact-item .value{font-weight:700; font-size:1.05rem;}
   .contact-item .value a{text-decoration:none; color:var(--ink);}
@@ -323,11 +324,49 @@
     .contact-card{padding:30px 22px;}
   }
 
-  .sky{position:relative; overflow:hidden;}
-  .sky .hero{position:relative; z-index:1;}
-  .footer-links{margin:0 0 12px; font-size:0.92rem;}
-  .footer-links a{color:var(--ink); font-weight:700; text-decoration:none; margin:0 10px;}
-  .footer-links a:hover{color:var(--coral-ink); text-decoration:underline;}
+
+  /* Kind words (homepage review) */
+  .kind{padding:0 24px 90px; max-width:760px; margin:0 auto;}
+  .kind .section-head{margin-bottom:28px;}
+  .kind-card{
+    margin:0; background:var(--white); border-radius:var(--radius-lg);
+    border:1px solid rgba(32,48,74,0.07); box-shadow:0 10px 24px rgba(238,142,119,0.08);
+    padding:34px 36px;
+  }
+  .kind-card blockquote{margin:0 0 16px; font-size:1.1rem; line-height:1.7; color:var(--text);}
+  .kind-card figcaption{font-family:'Caveat',cursive; font-size:1.5rem; font-weight:700; color:var(--coral-deep);}
+  .kind-card figcaption span{font-family:'Nunito Sans',sans-serif; font-size:0.85rem; font-weight:600; color:var(--ink-soft);}
+  .kind-more{text-align:center; margin:18px 0 0;}
+  .kind-more a{color:var(--coral-deep); font-weight:800; text-decoration:none;}
+  .kind-more a:hover{text-decoration:underline;}
+  @media (max-width:560px){ .kind-card{padding:26px 22px;} }
+
+  /* Nav: one line on wide screens, collapses to the menu below 1240px */
+  .nav{max-width:1240px;}
+  .brand span, nav a, .nav-login, .nav-cta{white-space:nowrap;}
+  @media (min-width:1241px){
+    .nav-menu{gap:20px;} nav ul{gap:18px;} nav a{font-size:0.9rem;}
+    .nav-actions{gap:12px;} .nav-cta{padding:9px 16px;}
+  }
+  @media (max-width:1240px){
+    .nav{padding:14px 18px;}
+    .brand span{font-size:1.35rem;}
+    .brand img{height:36px; width:36px;}
+    .nav-toggle{display:block;}
+    .nav-menu{
+      display:none; position:absolute; top:100%; left:0; right:0; z-index:60;
+      background:var(--cream); flex-direction:column; align-items:stretch; gap:0;
+      padding:6px 24px 20px; border-bottom:1px solid rgba(32,48,74,0.08);
+      box-shadow:0 14px 24px rgba(32,48,74,0.08);
+    }
+    .nav-menu.open{display:flex;}
+    nav ul{display:flex; flex-direction:column; gap:0; width:100%;}
+    nav ul li{border-top:1px solid rgba(32,48,74,0.08);}
+    nav ul li a{display:block; padding:14px 2px; font-size:0.95rem;}
+    .nav-actions{flex-direction:column; align-items:stretch; width:100%; gap:10px; margin-top:12px;}
+    .nav-login{text-align:center; padding:10px 0;}
+    .nav-cta{text-align:center;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -397,7 +436,13 @@
 }
 </script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-</head>
+<style>
+.gingham-top{height:4px;background:var(--coral);opacity:.9}
+.g-div{max-width:1080px;margin:0 auto 70px;height:14px;border-radius:999px;
+ background-color:#fff7e6;
+ background-image:repeating-linear-gradient(90deg,rgba(170,180,231,.55) 0 7px,transparent 7px 14px),repeating-linear-gradient(0deg,rgba(242,168,117,.55) 0 7px,transparent 7px 14px);
+ background-blend-mode:multiply;width:calc(100% - 48px)}
+</style></head>
 <body>
 
 <header>
@@ -415,8 +460,10 @@
         <li><a href="#services">Services</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#area">Service Area</a></li>
         <li><a href="resources.html">Client Forms</a></li>
         <li><a href="faq.html">FAQ</a></li>
+        <li><a href="local-resources.html">Local Resources</a></li>
       </ul>
       </nav>
       <div class="nav-actions">
@@ -426,9 +473,8 @@
     </div>
   </div>
 </header>
-<div class="gingham"></div>
+<div class="gingham-top"></div>
 
-<div class="sky">
 <section class="hero" id="top">
   <div class="hero-copy">
     <span class="eyebrow">Standley Lake &amp; the Sheridan Corridor, CO</span>
@@ -438,17 +484,14 @@
       <a class="btn btn-primary" href="interest.html">Book a consult</a>
       <a class="btn btn-secondary" href="#services">See services</a>
     </div>
-    <p style="margin-top:14px; font-size:0.9rem; color:var(--ink-soft);">Prefer to just text? Reach me directly at <a href="sms:+17205846059" style="color:var(--coral-ink); font-weight:700;">(720) 584-6059</a>.</p>
+    <p style="margin-top:14px; font-size:0.9rem; color:var(--ink-soft);">Prefer to just text? Reach me directly at <a href="tel:+17205846059" style="color:var(--coral-deep); font-weight:700;">(720) 584-6059</a>.</p>
   </div>
   <div class="hero-art">
-    <img src="SunPatchLogoMain.png" alt="Sun Patch Pet Care — a sleeping dog under a sun spiral">
+    <img src="SunPatchLogoMain.png" alt="Sun Patch Pet Care sun and paw logo">
   </div>
 </section>
-</div>
 
-<div class="divider">
-  <img src="ShorthandLogo.png" alt="Sun Patch Pet Care paw mark">
-</div>
+<div class="g-div"></div>
 
 <section class="services" id="services">
   <div class="section-head">
@@ -480,6 +523,7 @@
   </div>
 </section>
 
+<div class="g-div"></div>
 <section class="pricing" id="pricing">
   <div class="section-head">
     <span class="eyebrow">Rates</span>
@@ -508,10 +552,11 @@
       <div class="price-amt">+$15</div>
     </div>
   </div>
-  <p class="price-note">Drop-ins are a 30-minute minimum, twice daily for all dogs, 3-pet max ($3/extra pet). A fuel surcharge is added automatically to each visit: +$2 (under 15 min) / +$4 (15&ndash;30 min). Visits outside the standard service area: +$5 per 15 min. Existing clients can book directly through the <a href="login.html" style="color:var(--coral-ink); font-weight:700;">Precise Pet Care client portal</a>. New to Sun Patch? <a href="interest.html" style="color:var(--coral-ink); font-weight:700;">Book a consult</a> to get started.</p>
+  <p class="price-note">Drop-ins are a 30-minute minimum, twice daily for all dogs, 3-pet max ($3/extra pet). A fuel surcharge is added automatically to each visit: +$2 (under 15 min) / +$4 (15&ndash;30 min). Visits outside the standard service area: +$5 per 15 min. Existing clients can book directly through the <a href="login.html" style="color:var(--coral-deep); font-weight:700;">Precise Pet Care client portal</a>. New to Sun Patch? <a href="interest.html" style="color:var(--coral-deep); font-weight:700;">Book a consult</a> to get started.</p>
 
 </section>
 
+<div class="g-div"></div>
 <section class="about" id="about">
   <div class="about-art">
     <img src="SunPatchpfp.png" alt="Athena Engberg">
@@ -529,6 +574,20 @@
   </div>
 </section>
 
+<div class="g-div"></div>
+<section class="kind" id="reviews">
+  <div class="section-head">
+    <span class="eyebrow">Kind words</span>
+    <h2>What clients say</h2>
+  </div>
+  <figure class="kind-card">
+    <blockquote>&ldquo;Athena is fantastic! &hellip; Every time, we come home to happy, healthy, and purring cats. &hellip; We trust her completely with our cats and home. It&rsquo;s a relief to travel knowing everything is in such good hands.&rdquo;</blockquote>
+    <figcaption>Caroline K. <span>&middot; Cat parent, three stays</span></figcaption>
+  </figure>
+  <p class="kind-more"><a href="reviews.html">Read the full review &rarr;</a></p>
+</section>
+
+<div class="g-div"></div>
 <section class="area" id="area">
   <div class="area-copy">
     <span class="eyebrow">Where I work</span>
@@ -567,6 +626,7 @@
   </div>
 </div>
 
+<div class="g-div"></div>
 <section class="contact" id="contact">
   <h2>Let's set up a consult</h2>
   <p class="lede">Reach out to talk through your pet's routine, your home, and how Sun Patch Pet Care can help while you're away.</p>
@@ -586,7 +646,7 @@
         <div class="value">Standley Lake &amp; the Sheridan Corridor</div>
       </div>
     </div>
-    <p class="note">Existing clients: <a href="login.html" style="color:var(--coral-ink); font-weight:700;">log in to your client portal</a> to view your schedule and message your sitter.</p>
+    <p class="note">Existing clients: <a href="login.html" style="color:var(--coral-deep); font-weight:700;">log in to your client portal</a> to view your schedule and message your sitter.</p>
   </div>
 </section>
 
@@ -596,7 +656,6 @@
     <img src="ShorthandLogo.png" alt="Sun Patch Pet Care paw mark">
   </div>
   <p class="footer-tagline">A little sunshine while you're away.</p>
-  <p class="footer-links"><a href="index.html#area">Service Area</a><a href="local-resources.html">Local Resources</a><a href="reviews.html">Kind Words</a></p>
   &copy; 2026 Sun Patch Pet Care
 </footer>
 
